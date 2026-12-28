@@ -1,0 +1,8 @@
+# Workshop videos belong to their creators
+vertical/
+converted/
+# Personal / generated
+skip.txt
+config-backup.json
+cycler.log
+stop.flag
